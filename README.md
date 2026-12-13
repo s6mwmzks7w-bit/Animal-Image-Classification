@@ -34,3 +34,14 @@ Deep Learning project for classifying 37 cat and dog breeds using the Oxford-III
 - Torchvision
 - Scikit-learn
 - Kaggle GPU (Tesla T4)
+
+- ## Trained Model Checkpoints
+
+The trained ResNet18 model checkpoints can be downloaded from Google Drive:
+
+[Download Trained Models](https://drive.google.com/drive/folders/10ZnL9EKNhAYbY_aLxsYYWZdpvrHxQ85X?usp=sharing)
+
+Files included:
+- ResNet18_model.pth
+- ResNet18_LR001.pth
+- ResNet18_NoAug.pth
