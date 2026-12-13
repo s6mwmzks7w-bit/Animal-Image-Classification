@@ -60,3 +60,37 @@ The trained ResNet18 model checkpoints are available on Google Drive.
 - ResNet18_model.pth
 - ResNet18_LR001.pth
 - ResNet18_NoAug.pth
+
+## Reproducibility
+
+### Environment
+
+- Python
+- PyTorch
+- Torchvision
+- Scikit-learn
+- Matplotlib
+- GPU: NVIDIA Tesla T4 (Kaggle)
+
+### Dataset Preparation
+
+The project uses the Oxford-IIIT Pet Dataset with 37 classes.
+
+The dataset is divided into:
+- Training: 2,944 images
+- Validation: 736 images
+- Testing: 3,669 images
+
+### Training and Evaluation
+
+1. Open the Jupyter Notebook in Kaggle.
+2. Enable GPU acceleration (Tesla T4).
+3. Prepare the Oxford-IIIT Pet Dataset.
+4. Run the notebook cells in order to train the models and perform the experiments.
+5. Evaluate the models using Test Accuracy and Macro F1-score.
+
+### Reproducibility
+
+The main ResNet18 comparison was repeated using three random seeds: 42, 123, and 2026.
+
+The experiments used 10 training epochs and a batch size of 32.
