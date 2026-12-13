@@ -8,8 +8,10 @@ Deep Learning project for classifying 37 cat and dog breeds using the Oxford-III
 
 - Dataset: Oxford-IIIT Pet
 - Number of classes: 37
-- Training images: 3,680
+- Training images: 2,944
+- Validation images: 736
 - Testing images: 3,669
+- Total images: 7,349
 
 ## Models
 
