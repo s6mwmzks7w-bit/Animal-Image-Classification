@@ -49,6 +49,7 @@ Deep Learning project for classifying 37 cat and dog breeds using the Oxford-III
 - PyTorch
 - Torchvision
 - Scikit-learn
+- Matplotlib
 - Kaggle GPU (Tesla T4)
 
 ## Trained Model Checkpoints
@@ -91,7 +92,7 @@ The dataset is divided into:
 4. Run the notebook cells in order to train the models and perform the experiments.
 5. Evaluate the models using Test Accuracy and Macro F1-score.
 
-### Reproducibility
+### Random Seeds
 
 The main ResNet18 comparison was repeated using three random seeds: 42, 123, and 2026.
 
